@@ -1,6 +1,6 @@
 # xjibaobao
 
-✨ **手机/微信直接点开玩**：https://li2686.github.io/xjibaobao/
+
 
 一棵基于 Three.js + 自定义 GLSL 着色器 + 离线 MediaPipe 手势识别打造的 **3D 星海碎钻圣诞树**，完全离线可用，无需联网、无需构建、拿到双击就能玩。
 
